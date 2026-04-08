@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/
+
+# Antigravity / Gemini agent folder
+.gemini/
+
+# PHP session/temp files
+*.log
+
+# data.json – a local backup file, not needed in the repo
+# (keep the file in repo so GitHub Pages works cleanly)

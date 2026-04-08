@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpendSmart – Track Every Rupee With Precision</title>
+  <meta name="description" content="SpendSmart is a professional expense tracker with real-time analytics, AI insights, budget management, and predictive spending. No sign-up required." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/landing.css" />
+</head>
+<body class="landing-body">
+
+  <!-- ── Page Loader ── -->
+  <div id="page-loader">
+    <div class="loader-wordmark">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      SpendSmart
+    </div>
+    <div class="loader-line"></div>
+  </div>
+
+  <!-- ── Expense-Themed Animated Background ── -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ── Navigation ── -->
+  <nav class="landing-nav" id="landing-nav">
+    <div class="nav-logo">
+      <div class="nav-logo-mark">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      </div>
+      SpendSmart
+    </div>
+    <div class="nav-links">
+      <a href="#features" class="nav-link">Features</a>
+      <a href="#analytics" class="nav-link">Analytics</a>
+    </div>
+    <a href="dashboard.html" class="nav-cta" id="get-started-btn">
+      Open App
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+       ═══════════════════════════════════════════ -->
+  <section class="hero-section" id="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal">
+        <span class="hero-eyebrow-dot"></span>
+        Smart Expense Tracking
+      </div>
+
+      <h1 class="hero-title reveal" data-delay="100">
+        Know where every<br /><em>rupee goes</em>
+      </h1>
+
+      <p class="hero-subtitle reveal" data-delay="200">
+        SpendSmart gives you a clear picture of your finances — real-time analytics, budget control, and AI-driven insights, all in one place. No sign-up required.
+      </p>
+
+      <div class="hero-actions reveal" data-delay="300">
+        <a href="dashboard.html" class="btn-primary large">Start Tracking Free</a>
+        <a href="#features" class="btn-ghost">See how it works</a>
+      </div>
+
+      <div class="hero-stats-row reveal" data-delay="400">
+        <div class="hero-stat">
+          <span class="hero-stat-value" data-target="100">0</span>
+          <span class="hero-stat-label">% Free</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-value" data-target="7">0</span>
+          <span class="hero-stat-label">AI Insight types</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-value" data-target="0">0</span>
+          <span class="hero-stat-label">Data stored remotely</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dashboard Mockup -->
+    <div class="hero-visual reveal" data-delay="100">
+      <div class="dashboard-mockup">
+        <div class="dm-titlebar">
+          <div class="dm-dot r"></div>
+          <div class="dm-dot y"></div>
+          <div class="dm-dot g"></div>
+          <span class="dm-title">SpendSmart Dashboard</span>
+        </div>
+        <div class="dm-body">
+          <!-- Stats -->
+          <div class="dm-stats-row">
+            <div class="dm-stat">
+              <div class="dm-stat-label">Budget</div>
+              <div class="dm-stat-value">₹50,000</div>
+            </div>
+            <div class="dm-stat">
+              <div class="dm-stat-label">Spent</div>
+              <div class="dm-stat-value">₹28,450</div>
+            </div>
+            <div class="dm-stat">
+              <div class="dm-stat-label">Left</div>
+              <div class="dm-stat-value" style="color:var(--green)">₹21,550</div>
+            </div>
+          </div>
+          <!-- Budget bar -->
+          <div class="dm-progress-section">
+            <div class="dm-prog-label">
+              <span>Budget Usage</span>
+              <span>57%</span>
+            </div>
+            <div class="dm-prog-track"><div class="dm-prog-fill"></div></div>
+          </div>
+          <!-- Bar chart -->
+          <div class="dm-chart-area">
+            <div class="dm-chart-label">Monthly Spending</div>
+            <div class="dm-bars">
+              <div class="dm-bar" style="height:42%"></div>
+              <div class="dm-bar" style="height:65%"></div>
+              <div class="dm-bar" style="height:38%"></div>
+              <div class="dm-bar" style="height:80%"></div>
+              <div class="dm-bar active" style="height:57%"></div>
+              <div class="dm-bar" style="height:20%; opacity:0.3"></div>
+            </div>
+          </div>
+          <!-- Transactions -->
+          <div class="dm-transactions">
+            <div class="dm-tx">
+              <div class="dm-tx-dot" style="background:var(--blue)"></div>
+              <span class="dm-tx-name">Grocery Store</span>
+              <span class="dm-tx-date">Today</span>
+              <span class="dm-tx-amt">−₹850</span>
+            </div>
+            <div class="dm-tx">
+              <div class="dm-tx-dot" style="background:var(--amber)"></div>
+              <span class="dm-tx-name">Electricity Bill</span>
+              <span class="dm-tx-date">Yesterday</span>
+              <span class="dm-tx-amt">−₹1,200</span>
+            </div>
+            <div class="dm-tx">
+              <div class="dm-tx-dot" style="background:var(--green)"></div>
+              <span class="dm-tx-name">Coffee & Snacks</span>
+              <span class="dm-tx-date">2 days ago</span>
+              <span class="dm-tx-amt">−₹340</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FEATURES
+       ═══════════════════════════════════════════ -->
+  <section class="features-section" id="features">
+    <div class="section-header reveal">
+      <div class="section-label">Features</div>
+      <h2>Everything you need to manage money well</h2>
+      <p>Built for people who want real control over their spending — not just a list of transactions.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal" data-delay="0">
+        <div class="feature-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        </div>
+        <h3>Real-Time Analytics</h3>
+        <p>Pie charts, bar graphs, and monthly trend lines update instantly as you add expenses. Understand your spending at a glance.</p>
+      </div>
+      <div class="feature-card reveal" data-delay="100">
+        <div class="feature-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <h3>AI Insights Engine</h3>
+        <p>Seven types of smart alerts — overspending warnings, month-over-month comparisons, and next-month spending predictions.</p>
+      </div>
+      <div class="feature-card reveal" data-delay="200">
+        <div class="feature-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <h3>Budget Control</h3>
+        <p>Set a monthly budget. Track exactly how much you've used and how much remains — with alerts before you overspend.</p>
+      </div>
+      <div class="feature-card reveal" data-delay="300">
+        <div class="feature-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+        </div>
+        <h3>Spend Prediction</h3>
+        <p>Based on your last 3 months, SpendSmart forecasts what you'll likely spend next month, so you can plan ahead.</p>
+      </div>
+      <div class="feature-card reveal" data-delay="400">
+        <div class="feature-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </div>
+        <h3>CSV Export</h3>
+        <p>One-click export of all your expense data to CSV — compatible with Excel, Google Sheets, and accounting software.</p>
+      </div>
+      <div class="feature-card reveal" data-delay="500">
+        <div class="feature-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3>Fully Local</h3>
+        <p>All data is stored in your browser. No accounts, no servers, no cloud. Your finances stay completely private.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ANALYTICS PREVIEW
+       ═══════════════════════════════════════════ -->
+  <section class="analytics-section" id="analytics">
+    <div class="analytics-visual reveal">
+      <div class="analytics-mockup">
+        <div class="am-header">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          Monthly Overview
+        </div>
+        <div class="am-bars">
+          <div class="am-bar-group">
+            <div class="am-bar" style="--h:60%"><span class="am-bar-val">₹18k</span></div>
+            <span class="am-bar-label">Jan</span>
+          </div>
+          <div class="am-bar-group">
+            <div class="am-bar" style="--h:80%"><span class="am-bar-val">₹24k</span></div>
+            <span class="am-bar-label">Feb</span>
+          </div>
+          <div class="am-bar-group">
+            <div class="am-bar" style="--h:45%"><span class="am-bar-val">₹13k</span></div>
+            <span class="am-bar-label">Mar</span>
+          </div>
+          <div class="am-bar-group">
+            <div class="am-bar" style="--h:88%"><span class="am-bar-val">₹26k</span></div>
+            <span class="am-bar-label">Apr</span>
+          </div>
+          <div class="am-bar-group">
+            <div class="am-bar" style="--h:68%"><span class="am-bar-val">₹20k</span></div>
+            <span class="am-bar-label">May</span>
+          </div>
+          <div class="am-bar-group">
+            <div class="am-bar" style="--h:57%"><span class="am-bar-val">₹17k</span></div>
+            <span class="am-bar-label">Jun</span>
+          </div>
+        </div>
+        <div class="am-insights">
+          <div class="am-insight-item alert">
+            <span></span> Food spending exceeds 40% of budget
+          </div>
+          <div class="am-insight-item">
+            <span></span> Spending up 12% vs. last month
+          </div>
+          <div class="am-insight-item">
+            <span style="background:var(--green)"></span> Under budget for 3 months straight
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="analytics-content reveal" data-delay="200">
+      <div class="section-label">Live Analytics</div>
+      <h2>Data that actually tells you something</h2>
+      <p>Our analytics engine processes your expenses in real time — surfacing patterns, flagging anomalies, and keeping you informed without you having to dig.</p>
+      <ul class="analytics-list">
+        <li>Category-wise spending breakdown</li>
+        <li>Month-over-month comparison charts</li>
+        <li>Overspending threshold detection</li>
+        <li>Predictive next-month estimates</li>
+      </ul>
+      <a href="dashboard.html" class="btn-primary">Open Dashboard →</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CTA
+       ═══════════════════════════════════════════ -->
+  <section class="cta-section reveal" id="pricing">
+    <div class="cta-inner">
+      <h2>Start tracking your expenses today</h2>
+      <p>No sign-up. No credit card. No data leaves your browser. Just open the dashboard and go.</p>
+      <a href="dashboard.html" class="btn-primary large">Launch Dashboard →</a>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="landing-footer">
+    <div class="footer-logo">
+      <div class="footer-logo-mark">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      </div>
+      SpendSmart
+    </div>
+    <p class="footer-copy">© 2026 SpendSmart. Built with HTML, CSS, JS &amp; PHP.</p>
+  </footer>
+
+  <script src="js/landing.js"></script>
+</body>
+</html>
